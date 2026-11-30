@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:30:19+08:00",
+  "updated_at": "2026-11-30T11:54:43+08:00",
   "items": [
     {
       "symbol": "^GSPC",
@@ -27,24 +27,24 @@
     },
     {
       "symbol": "^HSI",
-      "price": 22694.77,
-      "change_pct": 2.11,
+      "price": 22829.71,
+      "change_pct": 0.59,
       "currency": "HKD",
       "name": "恒生指数",
       "group": "亚太"
     },
     {
       "symbol": "000001.SS",
-      "price": 3606.49,
-      "change_pct": 3.73,
+      "price": 3655.31,
+      "change_pct": 1.35,
       "currency": "CNY",
       "name": "上证指数",
       "group": "亚太"
     },
     {
       "symbol": "^N225",
-      "price": 58711.11,
-      "change_pct": 2.11,
+      "price": 59660.06,
+      "change_pct": 1.62,
       "currency": "JPY",
       "name": "日经225",
       "group": "亚太"
@@ -67,55 +67,55 @@
     },
     {
       "symbol": "GC=F",
-      "price": 3639.6,
-      "change_pct": 2.94,
+      "price": 3690.3,
+      "change_pct": 1.39,
       "currency": "USD",
       "name": "黄金",
       "group": "商品"
     },
     {
       "symbol": "SI=F",
-      "price": 43.17,
-      "change_pct": 7.78,
+      "price": 44.49,
+      "change_pct": 3.06,
       "currency": "USD",
       "name": "白银",
       "group": "商品"
     },
     {
       "symbol": "CL=F",
-      "price": 83.08,
-      "change_pct": -0.72,
+      "price": 84.05,
+      "change_pct": 1.17,
       "currency": "USD",
       "name": "WTI原油",
       "group": "商品"
     },
     {
       "symbol": "BZ=F",
-      "price": 95.44,
-      "change_pct": 0.88,
+      "price": 91.8,
+      "change_pct": -3.81,
       "currency": "USD",
       "name": "布伦特原油",
       "group": "商品"
     },
     {
       "symbol": "CNY=X",
-      "price": 6.64,
-      "change_pct": -0.29,
+      "price": 6.65,
+      "change_pct": -0.17,
       "currency": "CNY",
       "name": "美元/人民币",
       "group": "外汇"
     },
     {
       "symbol": "EURUSD=X",
-      "price": 1.1,
-      "change_pct": 0.02,
+      "price": 1.09,
+      "change_pct": -0.46,
       "currency": "USD",
       "name": "欧元/美元",
       "group": "外汇"
     },
     {
       "symbol": "JPY=X",
-      "price": 159.51,
+      "price": 159.52,
       "change_pct": 0.15,
       "currency": "JPY",
       "name": "美元/日元",
@@ -139,8 +139,8 @@
     },
     {
       "symbol": "BTC-USD",
-      "price": 59284.44,
-      "change_pct": -0.97,
+      "price": 60460.12,
+      "change_pct": 1.92,
       "currency": "USD",
       "name": "比特币",
       "group": "加密"
