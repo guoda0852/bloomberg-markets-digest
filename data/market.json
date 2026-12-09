@@ -1,106 +1,106 @@
 {
-  "updated_at": "2026-12-08T15:59:40+08:00",
+  "updated_at": "2026-12-09T15:26:10+08:00",
   "items": [
     {
       "symbol": "^GSPC",
-      "price": 7222.54,
-      "change_pct": -1.02,
+      "price": 7257.08,
+      "change_pct": 0.48,
       "currency": "USD",
       "name": "标普500",
       "group": "美股"
     },
     {
       "symbol": "^IXIC",
-      "price": 23826.04,
-      "change_pct": -1.49,
+      "price": 24026.11,
+      "change_pct": 0.84,
       "currency": "USD",
       "name": "纳斯达克",
       "group": "美股"
     },
     {
       "symbol": "^DJI",
-      "price": 50420.61,
-      "change_pct": -0.67,
+      "price": 50738.8,
+      "change_pct": 0.63,
       "currency": "USD",
       "name": "道琼斯",
       "group": "美股"
     },
     {
       "symbol": "^HSI",
-      "price": 22575.41,
-      "change_pct": 1.0,
+      "price": 22425.71,
+      "change_pct": -0.56,
       "currency": "HKD",
       "name": "恒生指数",
       "group": "亚太"
     },
     {
       "symbol": "000001.SS",
-      "price": 3639.59,
-      "change_pct": 1.08,
+      "price": 3635.07,
+      "change_pct": -0.12,
       "currency": "CNY",
       "name": "上证指数",
       "group": "亚太"
     },
     {
       "symbol": "^N225",
-      "price": 60012.33,
-      "change_pct": 0.65,
+      "price": 59354.99,
+      "change_pct": -1.1,
       "currency": "JPY",
       "name": "日经225",
       "group": "亚太"
     },
     {
       "symbol": "^GDAXI",
-      "price": 25799.36,
-      "change_pct": -0.45,
+      "price": 25758.99,
+      "change_pct": -0.16,
       "currency": "EUR",
       "name": "德国DAX",
       "group": "欧洲"
     },
     {
       "symbol": "^FTSE",
-      "price": 10976.9,
-      "change_pct": 0.01,
+      "price": 10951.7,
+      "change_pct": -0.23,
       "currency": "GBP",
       "name": "英国富时100",
       "group": "欧洲"
     },
     {
       "symbol": "GC=F",
-      "price": 3800.2,
-      "change_pct": 0.41,
+      "price": 3782.7,
+      "change_pct": -0.38,
       "currency": "USD",
       "name": "黄金",
       "group": "商品"
     },
     {
       "symbol": "SI=F",
-      "price": 45.82,
-      "change_pct": 2.66,
+      "price": 45.12,
+      "change_pct": 0.43,
       "currency": "USD",
       "name": "白银",
       "group": "商品"
     },
     {
       "symbol": "CL=F",
-      "price": 81.93,
-      "change_pct": 0.42,
+      "price": 82.37,
+      "change_pct": 0.1,
       "currency": "USD",
       "name": "WTI原油",
       "group": "商品"
     },
     {
       "symbol": "BZ=F",
-      "price": 90.31,
-      "change_pct": 0.47,
+      "price": 88.44,
+      "change_pct": -2.55,
       "currency": "USD",
       "name": "布伦特原油",
       "group": "商品"
     },
     {
       "symbol": "CNY=X",
-      "price": 6.67,
-      "change_pct": 0.03,
+      "price": 6.68,
+      "change_pct": 0.14,
       "currency": "CNY",
       "name": "美元/人民币",
       "group": "外汇"
@@ -108,15 +108,15 @@
     {
       "symbol": "EURUSD=X",
       "price": 1.09,
-      "change_pct": 0.4,
+      "change_pct": -0.09,
       "currency": "USD",
       "name": "欧元/美元",
       "group": "外汇"
     },
     {
       "symbol": "JPY=X",
-      "price": 160.54,
-      "change_pct": -0.12,
+      "price": 161.3,
+      "change_pct": 0.6,
       "currency": "JPY",
       "name": "美元/日元",
       "group": "外汇"
@@ -124,23 +124,23 @@
     {
       "symbol": "^TNX",
       "price": 5.0,
-      "change_pct": -0.36,
+      "change_pct": 0.0,
       "currency": "USD",
       "name": "美10年期国债收益率",
       "group": "债券"
     },
     {
       "symbol": "^VIX",
-      "price": 23.26,
-      "change_pct": 7.34,
+      "price": 21.83,
+      "change_pct": -6.15,
       "currency": "USD",
       "name": "VIX恐慌指数",
       "group": "债券"
     },
     {
       "symbol": "BTC-USD",
-      "price": 47588.54,
-      "change_pct": 0.39,
+      "price": 48195.79,
+      "change_pct": 1.9,
       "currency": "USD",
       "name": "比特币",
       "group": "加密"
