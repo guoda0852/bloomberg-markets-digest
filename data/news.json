@@ -1,88 +1,88 @@
 {
-  "updated_at": "2026-12-09T15:26:10+08:00",
+  "updated_at": "2026-12-10T19:00:20+08:00",
   "items": [
     {
-      "title": "Singapore Exchange Aims to Start Prediction Market in Asia First",
-      "title_zh": "新加坡交易所计划率先在亚洲推出预测市场",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVc4clhVS3hHNUtaR1l6NnZCR3FoeXFPVU5BSTN0eC1HdnNMQWhCZlFSWkZlVjV6YVQ0VUVvWFd3dzB0V2c5ajRWOVAyUTVFcWcyUkYwMDZoYVkwVnlNOUJGUkJiVC1neDlTUzNTdklDcVpUVlVSb1hlZlZsb1Z0anVodTNuT2hua2RQa1VvOXp0eDV3WGVyS1k4aUdpa3ZMSkNsMlJVd3FtS1pSZHhzTjRsdGpLdw?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 01:59:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
-      "title_zh": "摩根士丹利下调布伦特原油价格预测，因2027年供应过剩迫在眉睫",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 02:54:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
-      "title_zh": "亚洲股市面临人工智能波动和美联储利率考验：市场综述",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 07:12:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
-      "title_zh": "Nvidia 赶在关键筹资工具面临风险之际提交 10-Q 表格",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 01:22:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks",
-      "title_zh": "随着交易员关注人工智能交易风险，国债收益率曲线整体上行",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 04:37:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
-      "title_zh": "花旗集团因盈利不确定性而将韩国科斯达克指数的目标下调25%",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEpvZC05UEdqYUllN1VVOFBFc3hCQ0hoMVRjUUI5U2JpVDRIaVRwY0VEQTUtZWJONWVyYW5pcUp1U2d6cHI0bVFHZ2ZmQWxUNUJxOXFUOXloYjhLTFhZWXpFN3NkY0xlYWFCUWxyNkV4N09hX1dNZW5EdEpUc0lqLXVERzJtWENfbEhLSWFpQktUWThDMkhjSTZLZUZxSzRsT3ZaTk11SG9HR3lDaWY0dw?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 05:11:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
-      "title_zh": "中国股市期待重要经济会议释放新催化因素",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUVIOXdhQ2JCcUFJSmF0QUVibS1NXzU1SFZaRmVsSE5GUU1rWEN5NGNrMWlfT1JNclNGT1FkNndwc2JxcHVfS3hsNjVoZ0hra08yX1F2S3lnR0l6Zjk2d0loRGdpSE5sMEx2elByNnRtZGYyVXFqZDRhRktYUnRRM0lJZFhKMW4yQ1V5Z3hjbE1Ba2w2ZS1FZTcta0t2M01JcTYzZWtOM2dZNWJYamhHcA?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
-      "title_zh": "油价企稳，但中东油轮遇袭事件令市场神经紧绷",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 05:08:00 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Gatekeeping the Pump-and-Dumps",
-      "title_zh": "对“拉高出货”行为进行把关",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnRVYmRtcFpReWQ3VlBOUHd5ZGJ6NWFYWGg0OWdNNXhNTnllN1pHWkI0NHp5ZkxiNVJOaUotamlQRkhnZFRPQjZGLVIyb2d4ZlJrTVpXQnAwRHg1bUZoOW5nMEVGX0NzVkliREZHOFNDdUpRN2x3MlhFY08yeF83cDZtZC1BWGhINC1SSll6aHo?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 19:33:46 GMT",
+      "title": "Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment",
+      "title_zh": "Nscale 现金紧缩影响市场情绪，纳斯达克 100 指数期货下跌",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 08:39:44 GMT",
       "source": "Bloomberg.com"
     },
     {
-      "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point",
-      "title_zh": "华尔街对2018年式崩盘的恐惧忽视了一个关键点",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFNvTV9nb2NPRXA3VU0tMUo1YWZtcTFaT0JBeUgzS2tMeGhtR1pob0lPcXpSV0FxYUNSX1JwNFl0TzJtOG9tQTNWeUVBSkNlUkxJT3dDWFJJRE9uQ2hvSnp3VHJLdF9NR0JDOTNxMlZoR1ZRbjRzZ1M1ZFo4Rnk3MzVWQWZfaHhXaFh4RUQtR0hCUzdfX0RJbzlTU2Q3eHhUOU84SXZlcGNaUkRGcDRyZjFEVQ?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 12:00:00 GMT",
-      "source": "Bloomberg"
+      "title": "Warsh Signals Fed Won't Rush to Rescue Stock Market After Rate Hike",
+      "title_zh": "沃什暗示美联储在加息后不会急于拯救股市",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXhTVDlKR0kyVjBac3Jjdy1OcjAxT1R3clhHM21mZ3VET25oRUNxSlAyVDhVekktY3h0MHIxRXktR2RoaGRzRHlOMFB2WlBBQ2MyU0Z5Q1pZVHRWX25DN2k3a2o1UVVpY3FXUVA0R3FidEZxM1VlQUlpb2VOZlZjYVVhSUpFMG1waWFKZTFLdW5ZdW1wY3l6aDRmQ0pib2pqcUREVXctVVE5SkZDaDV1TWVYRVR4QQ?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 01:14:00 GMT",
+      "source": "Bloomberg.com"
     },
     {
-      "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
-      "title_zh": "英伟达在四天下跌后上涨，带动美国股指期货走高",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 21:12:17 GMT",
-      "source": "Bloomberg"
+      "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+      "title_zh": "美国限制措施后，中国黑市 Nvidia 芯片价格暴涨 30%",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 09:12:24 GMT",
+      "source": "Bloomberg.com"
     },
     {
-      "title": "Real Estate CLO Pioneer Sinks Into Crisis After 90% Stock Crash",
-      "title_zh": "房地产CLO先驱在股价暴跌90%后陷入危机",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2l2VDRzVDZtc2ZWYUIzMUpaNlhFZFZ6bEtLU0t0bTZqQTBSMlVhODl2MlZ5dngxai1Jcm5PN0hBWU9RTmFwVk0zWnpxdFc4ZXJySnhOUWloX0E3X0pKeFdSM3Q3VjRWTlhTeV9WcTBhVHNwZTBnM0JpZGlyeEU2RC1aeUd2bDV4WjBva0NfWUVuWHlBSzJ5MHd1YkpyYnFJWkhtMnd4SFJxM0pmZTB5aEtlOA?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 12:30:00 GMT",
+      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+      "title_zh": "美联储加息后美国股指期货上涨，英伟达上涨：市场结束",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 09:36:02 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+      "title_zh": "富达基金在中国和印度尼西亚寻找便宜货以击败同行",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkdIRERGYnY4bGw0cHVkV0FqSElHdUxIYnF2akx6Wlo3Zk5PbDlKMVpVV1hpaTBVOFVKVEFBVnRFTHN2dzZGUVYzVlMxbUtLY2txaUx2S2FCa0RlZko2M2JJWW1XLVFpcmhhN1pZQzN3RWJrTllpczMtOWpjd2FGWV8zdVhFeFBTNDl5bDBRR0hqMnNfd2J3X3pNMFdtc1lTX3lMTzd2R0dCZFBGTDBQS3Rn?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 00:24:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+      "title_zh": "摩根大通建立人工智能实验室为市场培训“基础模型”",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 14:09:39 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+      "title_zh": "中国多年来最大规模的信贷抛售引发了蔓延的担忧",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlIwRDhYOGJTZERPOW05ZVhiNWhTRmdKSGtNUy03cXJmNzdiakNsUjFVcVdLM2VYVGxGWDdfQ1N1OFZwbnV6RmFFQjFLNHlpejFoNFdybEtWblk4Y0EzV3J6SmNwYjEtMHZlNTNlbURXNjlGM09RMXNfNzJhV1dhb3lVYVFzeHlDdGpvaUdoT3dKekNaX1k0RXpEQnJNQVNEZ042bHRCU3pEX2JRdEV2ZHE3SQ?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 23:00:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "title_zh": "香港跟随美联储加息",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 04:38:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Will an AI Crash Resemble the Dot-Com Bust or the Financial Crisis?",
+      "title_zh": "人工智能崩溃会类似于互联网泡沫破灭或金融危机吗？",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXJPbHVmajgwdVAwRHNyYXllZEc1M1ZQekp6Um5IQVBQelk3c2JVTndaY0dkcTNycDZ3UVlMTVBfWDFwMTB2TE9EVHliQmpyT1JaWGZOZEV5ejB3NE9xekdHY2xuX085cWZzSXBxajBOWVd0czJQekUtZUw0Y3JCemQybTh2emgwY3NrX2Y4d3Y2dExaWWpUV1dOQTdENmZ2amhVZWs2ekVfcXJhTXdEbnFvZGFlcHRs?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
+      "title_zh": "银行股多头认为该行业的黄金时期又增加了一年",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmUwZ1FxTVlUeXhJTzM2cjMzc29TczcxMnFwMTI1RHltVGNtSndsRl9KWG1VTGxUc3ktQVhhMFV6RmtZSzhjTzhJRktSbG1OUy04Vk83NWU0XzRzR2dtWTF4eDVjVm51amZSUkpyZExQclZWX2EteXR3ZTF5UFpubjBscFotOWJJQk9JYTRYbXN1ZFNseUNhdktpX2JtY0FZMnVtVDlGeHpMWThEdFNLVkptYw?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 07:17:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "What If the Stocks Are Fake?",
+      "title_zh": "如果股票是假的怎么办？",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWZxTnBoVDBKeG9sdWlUcjFydFhMT1VWaWNibVJKMEk3cGxoVldoY2lFLXhjN3NBOUQ3UnhScFpFb2RkNzluVk00ZnZUTVU2bWFvYzhCV0p6RldDQUFLaGJpNzNJNHBUSWtnRzAyNWpZVFVCUllybDJpcHhCRnJZYmxta2xpSnZRU1cteg?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 19:39:08 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Stocks Rise in Toronto After Bank of Canada’s ‘Dovish Hike’",
+      "title_zh": "加拿大央行“鸽派加息”后多伦多股市上涨",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHNSMWdGMHhQbDZTbTN3Mm9RTXhXMXlqSFlwOFRhUjZyMTc1NjJENUpkYy1VTkNqQXdSSmdBUlZuZjdOdzFabS1PSkt2eXhzRDNVZ095N0hQUmM2NXdiV0xKaDgyVDNWMGxGRk45dnRQYnF1eVQyanQ0cXZqS01nVjVCT1poYXFnbG5NOHc3VFFGdVNDUHZZLUVEYi01OG5TR3M2dUxQVXpXOFdIYS0yYWp3?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 16:44:15 GMT",
       "source": "Bloomberg"
     }
   ]
